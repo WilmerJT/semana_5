@@ -1,0 +1,12 @@
+http://localhost:3000
+
+En esta ruta se muestra un mensaje que dice: servidor activo.
+
+http://localhost:3000/saludo
+
+En esta ruta se muestra un mensaje que dice: Hola comunidad
+
+http://localhost:3000/mensaje/juan
+
+En esta ruta se muestra un mensaje que dice: Hola juan pero si se cambia
+de nombre en la ruta mostrara ese nombre 

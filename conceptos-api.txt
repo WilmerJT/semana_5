@@ -1,0 +1,4 @@
+'/reporte'
+
+Espera una peticion POST a /reporte, lee el mensaje en el cuerpo de la peticion y devuelce un JSON con el texto recibido 
+En una aplicacion comunitaria serviria como un tablero de mensajes, donde se mostrarian avisos importantes.
